@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers</title>
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/bootstrap-reboot.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header__wrap">
+                <a href="#"><img src="icons/logo.svg" class="header__logo" alt="logo"></a>
+               <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+               
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#" class="nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+                        <li class="nav__item"><a href="#catalog" class="nav__link">Каталог</a></li>
+                        <li class="nav__item"><a href="#delivery" class="nav__link">Доставка</a></li>
+                    </ul>
+                </nav>
+                <a href="tel:+70001234567" class="header__call">8(000)123-45-67</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="homepage">
+        <div class="container-min">
+            <h1 class="homepage__title">Язык цветов — искусство выражать эмоции через цветы</h1>
+            <p class="text homepage__text">Язык цветов — это флористическая студия, где каждый букет рассказывает свою
+                историю.
+                Мы создаем уникальные композиции, которые передают ваши чувства и эмоции.
+                Наши флористы — настоящие художники, а цветы — их краски.
+                Доверьте нам ваши важные моменты, и мы превратим их в незабываемые воспоминания.</p>
+        </div>
+    </section>
+    <section class="services">
+        <div class="container-min">
+            <h2 id="services" class="services__title">мы предлагаем воспользоваться сервисом онлайн составления букета!</h2>
+            <div class="text services__text">Всё очень просто! </div>
+
+            <div class="services__list">
+                <h3 class="services__item">
+                    1. Выбор цветов:
+                </h3>
+                <p class="text services__description">Выберите 3 цветка, которые войдут в ваш букет. Под каждым цветком,
+                    вы
+                    найдете его значение, Чтобы точно передать ваши чувства.
+                </p>
+                <h3 class="services__item">
+                    2. Выбор упаковки: </h3>
+                <p class="text services__description">Подберите идеальную упаковку для вашего букета.  
+                </p>
+                <h3 class="services__item">
+                    3. Выбор ленты: </h3>
+                <p class="text services__description"> добавьте завершающий штрих — выберите ленту.
+                </p>
+            </div>
+
+            <div class="text services__text">Также вы можете посмотреть готовые букеты в разделе </div>
+        </div>
+    </section>
+
+    <!-- <section class="catalog">
+        <div class="container">
+            <h2 class="subtitle catalog__title">КАТАЛОГ</h2>
+            <div class="catalog__list">
+                
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide ">
+                            <img src="img/catalog/1 .png" alt="Антуриум">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Антуриум"><span> Антуриум</span></label>
+                        <p class="swiper__text">
+                            растение притягивает в дом удачу, любовь и богатство 
+                        </p>
+                        </div>
+                        <div class="swiper-slide ">
+                            <img src="img/catalog/2.png" alt="Герберы">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Герберы"> <span>Герберы</span></label>
+                            <p class="swiper__text">
+                                знак дружбы, симпатии и одобрения 
+                            </p>
+                        </div>
+                        <div class="swiper-slide catalog__swiper-slide">
+                            <img src="img/catalog/3.png" alt="Тюльпаны">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Тюльпаны"> <span>Тюльпаны</span></label>
+                            <p class="swiper__text">
+                                символизирует - радость, нежность, заботу и любовь
+                            </p>
+                        </div>
+                        
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide catalog__swiper-slide">
+                            <img src="img/catalog/color1.png" alt="Тюльпаны">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Зеленая лента"> <span>Зеленая
+                                лента</span> </label>
+                        </div>
+                        <div class="swiper-slide catalog__swiper-slide">
+                            <img src="img/catalog/color2.png" alt="Тюльпаны">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Бордо лента"> <span>Бордо лента</span> </label>
+                        </div>
+                        <div class="swiper-slide catalog__swiper-slide">
+                            <img src="img/catalog/color3.png" alt="Тюльпаны">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Голубая лента"> <span> Голубая
+                                лента</span></label>
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide catalog__swiper-slide">
+                            <img src="img/catalog/packaging1.png" alt="Тюльпаны">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Тишью"> <span> Тишью</span></label>
+                        </div>
+                        <div class="swiper-slide catalog__swiper-slide">
+                            <img src="img/catalog/packaging2.png" alt="Тюльпаны">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Крафт"> <span>Крафт</span> </label>
+                        </div>
+                        <div class="swiper-slide catalog__swiper-slide">
+                            <img src="img/catalog/packaging3.png" alt="Тюльпаны">
+                            <label class="text swiper-text"><input type="checkbox" class="add-to-cart" value="Бумага"> <span>Бумага</span> </label>
+                        </div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+            <div class="forms">
+                <div class="catalog__cart">
+                    <h3 class="subdesc">Корзина</h3>
+                    <div class="sale" id="catalog__cart-items">Выбранные товары: </div>
+                </div>
+                <div class="catalog__cart">
+<div class="catalog__cart-subwrap">
+    <form class="catalog__form" method="post" >
+        <input type="text" id="first_name" name="first_name" placeholder="Имя:" required>
+        <input type="tel" id="phone" name="phone" placeholder="Телефон:" required>
+        <input id="comment" name="comment" placeholder="Комментарий:" required>
+       
+        
+
+    </form>
+<button class="catalog__form-btn" type="submit">Отправить</button>
+
+</div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="catalog">
+        <div class="container">
+            <h2 id='catalog' class=" subtitle catalog__title">КАТАЛОГ</h2>
+            <div class="catalog__list">
+                <!-- Секция с каруселью для товаров -->
+                <div class="catalog__slider slick-carousel">
+                    <div class="swiper-slide">
+                        <img src="img/catalog/1 .png" alt="Антуриум">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Антуриум"> 
+                            <span>Антуриум</span>
+                        </label>
+                        <p class="swiper__text">растение притягивает в дом удачу, любовь и богатство</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/catalog/2.png" alt="Герберы">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Герберы"> 
+                            <span>Герберы</span>
+                        </label>
+                        <p class="swiper__text">знак дружбы, симпатии и одобрения</p>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/catalog/3.png" alt="Тюльпаны">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Тюльпаны"> 
+                            <span>Тюльпаны</span>
+                        </label>
+                        <p class="swiper__text">символизирует - радость, нежность, заботу и любовь</p>
+                    </div>
+                </div>
+    
+                <!-- Секция с каруселью для лент -->
+                <div class="catalog__slider slick-carousel">
+                    <div class="swiper-slide">
+                        <img src="img/catalog/color1.png" alt="Зеленая лента">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Зеленая лента"> 
+                            <span>Зеленая лента</span>
+                        </label>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/catalog/color2.png" alt="Бордо лента">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Бордо лента"> 
+                            <span>Бордо лента</span>
+                        </label>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/catalog/color3.png" alt="Голубая лента">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Голубая лента"> 
+                            <span>Голубая лента</span>
+                        </label>
+                    </div>
+                </div>
+    
+                <!-- Секция с каруселью для упаковки -->
+                <div class="catalog__slider slick-carousel">
+                    <div class="swiper-slide">
+                        <img src="img/catalog/packaging1.png" alt="Тишью">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Тишью"> 
+                            <span>Тишью</span>
+                        </label>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/catalog/packaging2.png" alt="Крафт">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Крафт"> 
+                            <span>Крафт</span>
+                        </label>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/catalog/packaging3.png" alt="Бумага">
+                        <label class="text swiper-text">
+                            <input type="checkbox" class="add-to-cart" value="Бумага"> 
+                            <span>Бумага</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="forms">
+                <div class="catalog__cart">
+                    <h3 class="subdesc">Корзина</h3>
+                    <div class="sale" id="catalog__cart-items">Выбранные товары: </div>
+                </div>
+    
+                <div class="catalog__cart">
+                    <div class="catalog__cart-subwrap">
+                        <form class="catalog__form" method="post">
+                            <input type="text" id="first_name" name="first_name" placeholder="Имя:" required>
+                            <input type="tel" id="phone" name="phone" placeholder="Телефон:" required>
+                            <input id="comment" name="comment" placeholder="Комментарий:" required>
+                        </form>
+                        <button class="catalog__form-btn" type="submit">Отправить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="popular">
+        <div class="container">
+            <div class="subtitle popular__title">Сейчас сезон</div>
+            <div class="subdesc popular__subdesc">фавориты месяца</div>
+            <div class="popular__wrap">
+                <div class="popular__wrap-cart">
+                    <a href="#" class="popular__link">
+                        <figure class=" popular__img-container">
+                            <img src="img/popular/01.png" alt="Изображение товара" class="popular__image">
+                        </figure>
+
+                        <p class="popular__text">ранункулюс</p>
+                    </a>
+                </div>
+                <div class="popular__wrap-cart">
+                    <a href="#" class="popular__link">
+                        <figure class=" popular__img-container">
+                            <img src="img/popular/02.png" alt="Изображение товара" class="popular__image">
+                        </figure>
+
+                        <p class="popular__text">антуриум</p>
+                    </a>
+                </div>
+                <div class="popular__wrap-cart">
+                    <a href="#" class="popular__link">
+                        <figure class=" popular__img-container">
+                            <img src="img/popular/03.png" alt="Изображение товара" class="popular__image">
+                        </figure>
+
+                        <p class="popular__text">ромашка </p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="showcase">
+        <div class="container">
+            <div class="subtitle showcase__title">Сейчас сезон</div>
+            <div class="subdesc showcase__subdesc">фавориты месяца</div>
+            <div class="popular__wrap showcase__wrap">
+                <div class="popular__wrap-cart showcase__wrap-cart">
+                    <a href="#" class="popular__link showcase__link">
+                        <figure class=" showcase__img-container">
+                            <img src="img/showcase/001.png" alt="Изображение товара" class="popular__image">
+                        </figure>
+
+                        <button class="showcase__btn">заказать</button>
+                    </a>
+                </div>
+                <div class="popular__wrap-cart showcase__wrap-cart">
+                    <a href="#" class="popular__link showcase__link">
+                        <figure class=" showcase__img-container">
+                            <img src="img/showcase/002.png" alt="Изображение товара" class="popular__image">
+                        </figure>
+
+                        <button class="showcase__btn">заказать</button>
+                    </a>
+                </div>
+                <div class="popular__wrap-cart showcase__wrap-cart">
+                    <a href="#" class="popular__link showcase__link">
+                        <figure class=" showcase__img-container">
+                            <img src="img/showcase/003.png" alt="Изображение товара" class="popular__image">
+                        </figure>
+
+                        <button class="showcase__btn">заказать</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="delivery" class="delivery">
+        <div class="container-min">
+            <div class="subtitle delivery__title">Часто задаваемые вопросы</div>
+         
+            <dl class="delivery__wrap">
+
+                <div class="delivery__item">
+                    <dt class="delivery__question">как сделать заказ?</dt>
+                    <dd class="text delivery__answer">Выберите букет, заполните форму заказа, и мы свяжемся с вами </dd>
+                </div>
+                <div class="delivery__item">
+                    <dt class="delivery__question">Условия доставки</dt>
+                    <dd class="text delivery__answer">Доставка по городу Москва Возможна срочная доставка </dd>
+                </div>
+                <div class="delivery__item">
+                    <dt class="delivery__question">вручение</dt>
+                    <dd class="text delivery__answer">Мы позаботимся о том, чтобы ваш букет был вручен с заботой и вниманием</dd>
+                </div>
+                <div class="delivery__item">
+                    <dt class="delivery__question">способы оплаты</dt>
+                    <dd class="text delivery__answer">Наличные, карта
+                    </dd>
+                </div>
+            </dl>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrap header__wrap">
+                <a href="#"><img src="icons/logo.svg" class="header__logo" alt="logo"></a>
+                <nav class="nav">
+                    <ul class="footer__nav-list nav__list">
+                        <li class="nav__item"><a href="#" class="footer__link nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="#services" class="footer__link nav__link">Услуги</a></li>
+                        <li class="nav__item"><a href="#catalog" class="nav__link">Каталог</a></li>
+                        <li class="nav__item"><a href="#delivery" class="footer__link nav__link">Доставка</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

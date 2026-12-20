@@ -1,0 +1,20 @@
+.homepage {
+    padding: 0px 0px 60px 0;
+    background: url("../img/homepage-bg.svg") center/cover no-repeat,
+        linear-gradient(90deg, rgb(248, 243, 240), rgb(238, 194, 201) 100%);
+ 
+
+    &__title {
+        // padding: 0 230px;
+        color: rgba(60, 75, 131, 0.7);
+        font-size: 58px;
+        line-height: 80px;
+        margin: 0;
+        
+
+    }
+
+    &__text {
+        margin: 20px 0 0 0;
+    }
+}

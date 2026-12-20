@@ -1,0 +1,48 @@
+.popular {
+    padding: 60px 0;
+    background: rgba(248, 243, 240, 1.00);
+
+    &__title {
+        text-align: right;
+    }
+
+    &__subdesc {
+        text-align: right;
+    }
+    &__image{
+        width: 100%;
+        height: auto;
+    }
+
+    &__wrap {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 60px;
+        width: 100%;
+        cursor: pointer;
+
+        &-cart {
+            display: flex;
+            width: 30%;
+        }
+    }
+
+    &__link {
+        text-decoration: none;
+        color: rgb(60, 75, 131);
+        font-size: 24px;
+        font-weight: 400;
+    }
+
+    &__text {
+        width: 100%;
+        margin-top: 26px;
+        height: 48px;
+        border-radius: 14px;
+        background: rgba(134, 143, 180, 0.42);
+        margin-bottom: 0;
+        text-align: center;
+        padding: 9px 0;
+    }
+
+}

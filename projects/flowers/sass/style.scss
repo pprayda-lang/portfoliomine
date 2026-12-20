@@ -1,0 +1,44 @@
+* {
+    font-family: 'Angst';
+    box-sizing: border-box;
+
+
+}
+
+.container {
+    max-width: 1360px;
+    padding: 0 30px;
+    margin: 0 auto;
+}
+.container-min {
+    max-width: 1360px;
+    padding: 0 150px;
+    margin: 0 auto;
+}
+
+
+
+
+
+
+@import 'blocks/header';
+@import 'blocks/homepage';
+@import 'blocks/services';
+@import 'blocks/text';
+@import 'blocks/catalog';
+@import 'blocks/popular';
+@import 'blocks/showcase';
+@import 'blocks/delivery';
+@import 'blocks/footer';
+@import 'blocks/media';
+
+
+
+
+
+
+
+
+
+
+

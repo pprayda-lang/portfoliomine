@@ -1,0 +1,25 @@
+.showcase {
+    padding: 60px 0;
+    background: rgba(248, 243, 240, 1.00);
+
+
+    &__title {
+
+        text-align: left;
+
+    }
+
+    &__btn {
+        display: block;
+        width: 233px;
+        height: 92px;
+        border-radius: 100px;
+        border: none;
+        background: rgb(238, 194, 201);
+        color: rgb(238, 124, 158);
+        font-size: 24px;
+        font-weight: 700;
+        margin: 26px auto 0 auto;
+
+    }
+}
